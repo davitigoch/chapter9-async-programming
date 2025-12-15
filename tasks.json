@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "title": "Process user registration",
+    "description": "Validate user data and create account",
+    "priority": "high",
+    "estimatedTime": 2000,
+    "shouldFail": false
+  },
+  {
+    "id": 2,
+    "title": "Send welcome email",
+    "description": "Send welcome email to new user",
+    "priority": "medium",
+    "estimatedTime": 1500,
+    "shouldFail": false
+  },
+  {
+    "id": 3,
+    "title": "Generate user profile",
+    "description": "Create default user profile settings",
+    "priority": "low",
+    "estimatedTime": 1000,
+    "shouldFail": false
+  },
+  {
+    "id": 4,
+    "title": "Process payment",
+    "description": "Handle payment processing",
+    "priority": "high",
+    "estimatedTime": 3000,
+    "shouldFail": true
+  },
+  {
+    "id": 5,
+    "title": "Update analytics",
+    "description": "Log user registration in analytics",
+    "priority": "low",
+    "estimatedTime": 800,
+    "shouldFail": false
+  },
+  {
+    "id": 6,
+    "title": "Backup user data",
+    "description": "Create backup of user information",
+    "priority": "medium",
+    "estimatedTime": 2500,
+    "shouldFail": false
+  },
+  {
+    "id": 7,
+    "title": "Send notification",
+    "description": "Send push notification to mobile app",
+    "priority": "medium",
+    "estimatedTime": 1200,
+    "shouldFail": false
+  },
+  {
+    "id": 8,
+    "title": "Update cache",
+    "description": "Update application cache with new data",
+    "priority": "high",
+    "estimatedTime": 500,
+    "shouldFail": false
+  }
+]

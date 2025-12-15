@@ -1,0 +1,13 @@
+{
+  "name": "async-task-runner",
+  "version": "1.0.0",
+  "description": "A Node.js script demonstrating asynchronous programming with callbacks, Promises, and async/await",
+  "main": "taskRunner.js",
+  "scripts": {
+    "start": "node taskRunner.js",
+    "test": "node testRunner.js"
+  },
+  "keywords": ["async", "promises", "callbacks", "nodejs"],
+  "author": "Student",
+  "license": "ISC"
+}
